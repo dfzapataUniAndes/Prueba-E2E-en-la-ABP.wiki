@@ -30,6 +30,7 @@ EP_09 | Como administrador inicio sesión, creo un tag en Ghost exitosamente y l
 EP_10 | Como administrador inicio sesión, trato de crear un tag en Ghost sin descripción y hago clic en guardar| Crear Tags 
 EP_11 | Como administrador inicio sesión, trato de crear un tag en Ghost sin titulo pero con descripción y hago clic en guardar| Crear Tags 
 EP_12 | Como administrador inicio sesión, trato de crear un tag en Ghost con titulo pero con una descripción excesivamente larga| Crear Tags 
+EP_17 | Como administrador inicio sesión, trato de crear un post en Ghost con titulo vacio pero con contenido y hago clic en publicar | Crear Posts 
 
 ## Resumen pros y contras
 
