@@ -31,6 +31,10 @@ EP_10 | Como administrador inicio sesión, trato de crear un tag en Ghost sin de
 EP_11 | Como administrador inicio sesión, trato de crear un tag en Ghost sin titulo pero con descripción y hago clic en guardar| Crear Tags 
 EP_12 | Como administrador inicio sesión, trato de crear un tag en Ghost con titulo pero con una descripción excesivamente larga| Crear Tags 
 EP_17 | Como administrador inicio sesión, trato de crear un post en Ghost con titulo vacio pero con contenido y hago clic en publicar | Crear Posts 
+EP_18 | Como administrador inicio sesión, cuando no hay Members me agrego a mi mismo | Crear Member
+EP_19 | Como administrador inicio sesión, no puedo crear un nuevo member sin haber completado el campo de Email.  | Crear Member
+EP_20 | Como administrador inicio sesión, puedo completar todos los campos de la sección ENGAGEMENT del formulario de nuevo miembro.  | Crear Member
+EP_21 | Como administrador inicio sesión, puedo crear un usuario desactivando la opción de Newsletter. (WIP)  | Crear Member
 
 ## Resumen pros y contras
 
@@ -47,6 +51,8 @@ EP_17 | Como administrador inicio sesión, trato de crear un post en Ghost con t
 - **Configuración más compleja:** Kraken requiere una configuración y mantenimiento más detallados, lo que puede ser menos eficiente que Cypress al trabajar con pruebas repetitivas de UI en Ghost.
 - **Tiempo de desarrollo de pruebas más largo:** La estructura y precisión de Kraken, aunque ideal para pruebas detalladas, puede aumentar el tiempo necesario para desarrollar pruebas, lo cual es menos ideal si se busca automatizar rápidamente la creación y verificación de funcionalidades en Ghost.
 - **Debugging menos intuitivo:** A diferencia de Cypress, Kraken no tiene una interfaz visual de ejecución de pruebas. Esto hace que el proceso de debugging sea más complejo, ya que requiere revisar los logs o hacer capturas de pantalla para identificar problemas.
+- **Se vuelve complejo la instalación de librerías cómo WebDriver/Global utils, y es confuso ya que en el fondo Kraken usa WebDriver.
+- **La documentación no explica todos los métodos de su API o cómo usarlos para generar aplicaciones escalables y funciones reutilizables 
 
 ### Cypress
 
