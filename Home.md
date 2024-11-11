@@ -38,13 +38,24 @@ EP_12 | Como administrador inicio sesión, trato de crear un tag en Ghost con ti
 **Pros**
 * Es muy descriptivo
 
+
 **Contras**
 * Muy poca documentación
+
+
 
 ### Cypress
 
 **Pros**
 * Muy buena documentación
 
+- **Velocidad y eficiencia en la creación de tests:** Cypress permite ejecutar pruebas en tiempo real y proporciona una interfaz visual que facilita la depuración. Esto es útil al crear y probar la interfaz de administración de Ghost, ya que se pueden ver los cambios de inmediato.
+
+- **Buen manejo de interacciones complejas de UI:** Cypress maneja bien los formularios de entrada de texto, clics y cambios de estado. Para crear y verificar posts, tags, o otra funcionalidad, Cypress facilita simular la interacción de un usuario real que introduce títulos, contenido y etiquetas, y luego verifica que estos aparezcan correctamente en la lista
+
 **Contras**
 * Se deben hacer muchas configuraciones 
+
+- **Limitaciones en pruebas paralelas**: Dado que Cypress tiene limitaciones en la ejecución de pruebas en paralelo sin configuraciones adicionales, la ejecución de un gran número de pruebas (por ejemplo, varios tipos de posts o tags con distintos estados) puede llevar más tiempo en comparación con otras herramientas.
+
+- **Problemas potenciales con datos persistentes**: Cypress no tiene un control nativo de datos en la base de datos de Ghost, lo cual puede ser un desafío si se desea que las pruebas sean completamente independientes y no dejen registros persistentes después de cada ejecución.
