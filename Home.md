@@ -22,6 +22,10 @@ EP_01 | Como administrador inicio sesión, creo una página en Ghost exitosament
 EP_02 | Como administrador inicio sesión, creo una página con una imagen por defecto y la visualizo luego de creada | Crear Pages 
 EP_03 | Como administrador inicio sesión, creo una página como borrador y la visualizo en el listado de páginas como draft | Crear Pages 
 EP_04 | Como administrador inicio sesión, intento crear y hacer preview de una página en Ghost sin contenido y valido el draft generado | Crear Pages 
+EP_05 | Como administrador inicio sesión, creo un post en Ghost exitosamente y lo veo en el listado de posts | Crear Posts 
+EP_06 | Como administrador inicio sesión, trato de crear un post en Ghost sin completar el titulo, el contenido y hago clic en publicar| Crear Posts 
+EP_07 | Como administrador inicio sesión, trato de crear un post en Ghost con titulo pero sin contenido y hago clic en publicar | Crear Posts 
+EP_08 | Como administrador inicio sesión, trato de crear un post en Ghost con titulo vacio pero con contenido y hago clic en publicar | Crear Posts 
 
 ## Resumen pros y contras
 
