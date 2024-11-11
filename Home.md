@@ -36,33 +36,24 @@ EP_12 | Como administrador inicio sesión, trato de crear un tag en Ghost con ti
 ### Kraken
 
 **Pros**
-* Es muy descriptivo
-
-- ** Pruebas multiplataforma:** Kraken permite ejecutar pruebas tanto en entornos móviles como en web, lo que podría ser útil si se necesita validar que Ghost funciona en dispositivos móviles o navegadores específicos.
-
-- **Soporte para BDD con Cucumber:** Kraken se integra con Cucumber, permitiendo escribir pruebas en lenguaje Gherkin, lo que facilita la colaboración entre el equipo técnico y los stakeholders. Esto es beneficioso si los escenarios de prueba (como crear posts, tags, entre otros) necesitan ser validados y comprendidos por diferentes miembros del equipo.
+- **Es muy descriptivo.**
+- **Pruebas multiplataforma:** Kraken permite ejecutar pruebas tanto en entornos móviles como en web, lo cual es útil si se necesita validar que Ghost funcione en dispositivos móviles o navegadores específicos.
+- **Soporte para BDD con Cucumber:** Kraken se integra con Cucumber, permitiendo escribir pruebas en lenguaje Gherkin. Esto facilita la colaboración entre el equipo técnico y los stakeholders, lo que es beneficioso si los escenarios de prueba (como crear posts y tags) necesitan ser validados y comprendidos por diferentes miembros del equipo.
 
 **Contras**
-* Muy poca documentación.
-
-- **Configuración más compleja:** Kraken suele requerir una configuración y mantenimiento más detallados, lo que puede ser menos eficiente que Cypress cuando se trabaja con pruebas repetitivas de UI en Ghost.
-
-- **Tiempo de desarrollo de pruebas más largo:** La estructura y precisión que exige Kraken, aunque ideal para pruebas detalladas, puede aumentar el tiempo necesario para desarrollar pruebas, lo cual es menos ideal si el objetivo es automatizar rápidamente la creación y verificación de funcionalidades en Ghost.
+- **Muy poca documentación.**
+- **Configuración más compleja:** Kraken requiere una configuración y mantenimiento más detallados, lo que puede ser menos eficiente que Cypress al trabajar con pruebas repetitivas de UI en Ghost.
+- **Tiempo de desarrollo de pruebas más largo:** La estructura y precisión de Kraken, aunque ideal para pruebas detalladas, puede aumentar el tiempo necesario para desarrollar pruebas, lo cual es menos ideal si se busca automatizar rápidamente la creación y verificación de funcionalidades en Ghost.
 
 ### Cypress
 
 **Pros**
-* Muy buena documentación.
-
+- **Muy buena documentación.**
 - **Configuración y uso intuitivo:** Cypress es fácil de configurar y tiene una curva de aprendizaje baja, lo que permite iniciar pruebas rápidamente.
-
 - **Velocidad y eficiencia en la creación de tests:** Cypress permite ejecutar pruebas en tiempo real y proporciona una interfaz visual que facilita la depuración. Esto es útil al crear y probar la interfaz de administración de Ghost, ya que se pueden ver los cambios de inmediato.
-
-- **Buen manejo de interacciones complejas de UI:** Cypress maneja bien los formularios de entrada de texto, clics y cambios de estado. Para crear y verificar posts, tags, o otra funcionalidad, Cypress facilita simular la interacción de un usuario real que introduce títulos, contenido y etiquetas, y luego verifica que estos aparezcan correctamente en la lista
+- **Buen manejo de interacciones complejas de UI:** Cypress maneja bien los formularios de entrada de texto, clics y cambios de estado. Para crear y verificar posts, tags u otras funcionalidades, Cypress facilita simular la interacción de un usuario real que introduce títulos, contenido y etiquetas, y luego verifica que estos aparezcan correctamente en la lista.
 
 **Contras**
-* Se deben hacer muchas configuraciones en algunos casos. 
-
-- **Limitaciones en pruebas paralelas**: Dado que Cypress tiene limitaciones en la ejecución de pruebas en paralelo sin configuraciones adicionales, la ejecución de un gran número de pruebas (por ejemplo, varios tipos de posts o tags con distintos estados) puede llevar más tiempo en comparación con otras herramientas.
-
-- **Problemas potenciales con datos persistentes**: Cypress no tiene un control nativo de datos en la base de datos de Ghost, lo cual puede ser un desafío si se desea que las pruebas sean completamente independientes y no dejen registros persistentes después de cada ejecución.
+- **Requiere configuraciones adicionales en algunos casos.**
+- **Limitaciones en pruebas paralelas:** Cypress tiene limitaciones en la ejecución de pruebas en paralelo sin configuraciones adicionales, lo que puede ser una desventaja al ejecutar un gran número de pruebas (por ejemplo, varios tipos de posts o tags con distintos estados).
+- **Problemas potenciales con datos persistentes:** Cypress no tiene un control nativo de datos en la base de datos de Ghost, lo cual puede ser un desafío si se desea que las pruebas sean completamente independientes y no dejen registros persistentes después de cada ejecución.
