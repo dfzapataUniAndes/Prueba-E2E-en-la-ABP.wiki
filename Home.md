@@ -25,7 +25,11 @@ EP_04 | Como administrador inicio sesión, intento crear y hacer preview de una 
 EP_05 | Como administrador inicio sesión, creo un post en Ghost exitosamente y lo veo en el listado de posts | Crear Posts 
 EP_06 | Como administrador inicio sesión, trato de crear un post en Ghost sin completar el titulo, el contenido y hago clic en publicar| Crear Posts 
 EP_07 | Como administrador inicio sesión, trato de crear un post en Ghost con titulo pero sin contenido y hago clic en publicar | Crear Posts 
-EP_08 | Como administrador inicio sesión, trato de crear un post en Ghost con titulo vacio pero con contenido y hago clic en publicar | Crear Posts 
+EP_08 | Como administrador inicio sesión, trato de crear un post en Ghost con titulo vacio pero con contenido y hago clic en publicar | Crear Tags 
+EP_09 | Como administrador inicio sesión, creo un tag en Ghost exitosamente y lo veo en el listado de tags| Crear Tags 
+EP_10 | Como administrador inicio sesión, trato de crear un tag en Ghost sin descripción y hago clic en guardar| Crear Tags 
+EP_11 | Como administrador inicio sesión, trato de crear un tag en Ghost sin titulo pero con descripción y hago clic en guardar| Crear Tags 
+EP_12 | Como administrador inicio sesión, trato de crear un tag en Ghost con titulo pero con una descripción excesivamente larga| Crear Tags 
 
 ## Resumen pros y contras
 
