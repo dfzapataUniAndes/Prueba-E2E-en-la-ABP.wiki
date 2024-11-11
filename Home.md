@@ -49,6 +49,7 @@ EP_12 | Como administrador inicio sesión, trato de crear un tag en Ghost con ti
 **Pros**
 * Muy buena documentación
 
+- **Configuración y uso intuitivo:** Cypress es fácil de configurar y tiene una curva de aprendizaje baja, lo que permite iniciar pruebas rápidamente.
 - **Velocidad y eficiencia en la creación de tests:** Cypress permite ejecutar pruebas en tiempo real y proporciona una interfaz visual que facilita la depuración. Esto es útil al crear y probar la interfaz de administración de Ghost, ya que se pueden ver los cambios de inmediato.
 
 - **Buen manejo de interacciones complejas de UI:** Cypress maneja bien los formularios de entrada de texto, clics y cambios de estado. Para crear y verificar posts, tags, o otra funcionalidad, Cypress facilita simular la interacción de un usuario real que introduce títulos, contenido y etiquetas, y luego verifica que estos aparezcan correctamente en la lista
