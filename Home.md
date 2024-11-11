@@ -40,12 +40,14 @@ EP_12 | Como administrador inicio sesión, trato de crear un tag en Ghost con ti
 
 - ** Pruebas multiplataforma:** Kraken permite ejecutar pruebas tanto en entornos móviles como en web, lo que podría ser útil si se necesita validar que Ghost funciona en dispositivos móviles o navegadores específicos.
 
+- **Soporte para BDD con Cucumber:** Kraken se integra con Cucumber, permitiendo escribir pruebas en lenguaje Gherkin, lo que facilita la colaboración entre el equipo técnico y los stakeholders. Esto es beneficioso si los escenarios de prueba (como crear posts, tags, entre otros) necesitan ser validados y comprendidos por diferentes miembros del equipo.
 
 **Contras**
 * Muy poca documentación.
 
 - **Configuración más compleja:** Kraken suele requerir una configuración y mantenimiento más detallados, lo que puede ser menos eficiente que Cypress cuando se trabaja con pruebas repetitivas de UI en Ghost.
 
+- **Tiempo de desarrollo de pruebas más largo:** La estructura y precisión que exige Kraken, aunque ideal para pruebas detalladas, puede aumentar el tiempo necesario para desarrollar pruebas, lo cual es menos ideal si el objetivo es automatizar rápidamente la creación y verificación de funcionalidades en Ghost.
 
 ### Cypress
 
