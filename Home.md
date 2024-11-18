@@ -73,6 +73,3 @@ EP_21 | Como administrador inicio sesión, puedo crear un usuario desactivando l
 - **Requiere configuraciones adicionales en algunos casos.**
 - **Limitaciones en pruebas paralelas:** Cypress tiene limitaciones en la ejecución de pruebas en paralelo sin configuraciones adicionales, lo que puede ser una desventaja al ejecutar un gran número de pruebas (por ejemplo, varios tipos de posts o tags con distintos estados).
 - **Problemas potenciales con datos persistentes:** Cypress no tiene un control nativo de datos en la base de datos de Ghost, lo cual puede ser un desafío si se desea que las pruebas sean completamente independientes y no dejen registros persistentes después de cada ejecución.
-
-### Incidencias encontradas
-https://github.com/dfzapataUniAndes/Prueba-E2E-en-la-ABP/issues/1
