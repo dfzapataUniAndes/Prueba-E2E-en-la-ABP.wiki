@@ -6,5 +6,14 @@ Una vez creadas las imágenes desde la herramienta de pruebas se considera que R
 Además es una herramienta sencilla de usar, con una fácil implementación y sería recomendable para usar en el futuro debido a su sencilla integración con NodeJS.
 
 
-### Incidencias encontradas
+## Incidencias encontradas
 https://github.com/dfzapataUniAndes/Prueba-E2E-en-la-ABP/issues/1
+
+
+## Registro diferencias visuales:
+
+1. https://github.com/dfzapataUniAndes/Prueba-E2E-en-la-ABP/issues/2
+2. https://github.com/dfzapataUniAndes/Prueba-E2E-en-la-ABP/issues/3
+3. https://github.com/dfzapataUniAndes/Prueba-E2E-en-la-ABP/issues/4
+4. https://github.com/dfzapataUniAndes/Prueba-E2E-en-la-ABP/issues/5
+5. https://github.com/dfzapataUniAndes/Prueba-E2E-en-la-ABP/issues/6
