@@ -64,7 +64,7 @@ Pool de datos a-priori:
 
 Utiliza un archivo aprioriData.js con entradas predefinidas que cubren casos válidos e inválidos como nombres vacíos, caracteres especiales, duplicados, etc.
 
-##Datos Dinámicos con Faker.js:
+## Datos Dinámicos con Faker.js:
 
 Se generan 10 entradas de tags con nombres y descripciones aleatorias usando la librería Faker.js para crear datos dinámicos de forma sencilla.
 Escenarios Aleatorios con Chance.js:
@@ -76,10 +76,6 @@ Utilizando la librería Chance.js, se generan 10 entradas de datos aleatorios pa
 Se cubren múltiples casos de prueba para la creación de tags con diferentes tipos de entradas.
 Cada escenario verifica si la funcionalidad de crear un tag en Ghost maneja correctamente entradas válidas e inválidas, además de probar datos generados dinámicamente y aleatoriamente para una cobertura más completa.
 Las funciones están implementadas usando una estructura Given, When, Then para facilitar su mantenimiento y reutilización.
-
-
-
-
 
 
 
