@@ -1,5 +1,88 @@
 # Welcome to the Prueba-E2E-en-la-ABP wiki!
 
+## Entrega Semana 7 
+
+[Url entrega semana 7]()
+
+En esta semana se avanzó en la implementación de escenarios de prueba E2E para la funcionalidades en Ghost utilizando Cypress. Se trabajó en la automatización de pruebas utilizando tres estrategias de generación de datos: Pool de datos a-priori, Datos Dinámicos con Faker.js y Escenarios Aleatorios con Chance.js.
+
+## Listado de funcionalidades 
+
+### Crear Pages 
+Desde la vista principal de pages existe la opción de crear una nueva Página, la cual lleva a una nueva vista en la cual se puede agregar una imagen introductoria, un título, y un texto para el contenido.  A la derecha de esta vista se puede desplegar un menú con las siguientes configuraciones: URL del post, fecha de publicación, Tags, Acceso al post, Síntesis del contenido, Autores del post, Destacar este post, Historia del Post, Inyección de código, Google meta data, X Card, Facebook card, Atajos del teclado. 
+
+### Editar Pages 
+Desde la vista de Pages al hacer clic en una página, se pueden ver los detalles del post ya creado y así editar los diferentes detalles o configuraciones previamente creados. 
+
+### Crear Member
+El administrador de ghost puede crear miembros del sitio web para que puedan subscribirse y recibir anuncios de los posts que se crean, indicando un Name, email, labels, note, además de suscribirlo a newsletters. 
+
+### Crear Post
+Desde la vista de Posts se encuentra el botón de Crear nuevo Post, el cual muestra una nueva vista en donde se puede agregar una imagen principal para cada post, un Título, y el texto del contenido. A la derecha de esta vista se puede desplegar un menú con las siguientes configuraciones: URL del post, fecha de publicación, Tags, Acceso al post, Síntesis del contenido, Autores del post, Destacar este post, Historia del Post, Inyección de código, Google meta data, X Card, Facebook card, Atajos del teclado. 
+
+### Crear Tag
+Desde la vista principal de Tags existe la opción de crear un nuevo tag, la cual lleva a una nueva vista en la cual se puede agregar datos cómo Nombre, Color, imagen del tag, slug, descripción, y unas opciones de contenido extra para optimización de motores de búsqueda como Meta data, X card, Facebook Card, Inyección de código. 
+
+<!--StartFragment--><h4><strong>Escenarios de prueba de Tag</strong></h4><p>A continuación se describen los 30 escenarios de prueba que cubren diversas situaciones para la creación de tags en Ghost:</p>
+ID | Descripción | Estrategia de Generación de Datos
+-- | -- | --
+EP_A1 | Crear un tag válido con datos a-priori | a-priori
+EP_A2 | Crear un tag con nombre vacío (a-priori) | a-priori
+EP_A3 | Crear un tag con caracteres especiales en el nombre (a-priori) | a-priori
+EP_A4 | Crear un tag con descripción muy larga (a-priori) | a-priori
+EP_A5 | Crear un tag con números en el nombre (a-priori) | a-priori
+EP_A6 | Crear un tag con solo espacios en el nombre (a-priori) | a-priori
+EP_A7 | Crear un tag duplicado (a-priori) | a-priori
+EP_A8 | Crear un tag con caracteres Unicode (a-priori) | a-priori
+EP_A9 | Crear un tag con un nombre muy largo (a-priori) | a-priori
+EP_A10 | Crear un tag con una descripción que contiene números (a-priori) | a-priori
+EP_D1 | Crear un tag con datos dinámicos generados con Faker | Faker.js
+EP_D2 | Crear un tag con datos dinámicos generados con Faker | Faker.js
+EP_D3 | Crear un tag con datos dinámicos generados con Faker | Faker.js
+EP_D4 | Crear un tag con datos dinámicos generados con Faker | Faker.js
+EP_D5 | Crear un tag con datos dinámicos generados con Faker | Faker.js
+EP_D6 | Crear un tag con datos dinámicos generados con Faker | Faker.js
+EP_D7 | Crear un tag con datos dinámicos generados con Faker | Faker.js
+EP_D8 | Crear un tag con datos dinámicos generados con Faker | Faker.js
+EP_D9 | Crear un tag con datos dinámicos generados con Faker | Faker.js
+EP_D10 | Crear un tag con datos dinámicos generados con Faker | Faker.js
+EP_R1 | Crear un tag aleatorio generado con Chance | Chance.js
+EP_R2 | Crear un tag aleatorio generado con Chance | Chance.js
+EP_R3 | Crear un tag aleatorio generado con Chance | Chance.js
+EP_R4 | Crear un tag aleatorio generado con Chance | Chance.js
+EP_R5 | Crear un tag aleatorio generado con Chance | Chance.js
+EP_R6 | Crear un tag aleatorio generado con Chance | Chance.js
+EP_R7 | Crear un tag aleatorio generado con Chance | Chance.js
+EP_R8 | Crear un tag aleatorio generado con Chance | Chance.js
+EP_R9 | Crear un tag aleatorio generado con Chance | Chance.js
+EP_R10 | Crear un tag aleatorio generado con Chance | Chance.js
+
+
+## Estrategias utilizadas
+
+Pool de datos a-priori:
+
+Utiliza un archivo aprioriData.js con entradas predefinidas que cubren casos válidos e inválidos como nombres vacíos, caracteres especiales, duplicados, etc.
+
+##Datos Dinámicos con Faker.js:
+
+Se generan 10 entradas de tags con nombres y descripciones aleatorias usando la librería Faker.js para crear datos dinámicos de forma sencilla.
+Escenarios Aleatorios con Chance.js:
+
+Utilizando la librería Chance.js, se generan 10 entradas de datos aleatorios para validar la capacidad de Ghost para manejar tags con entradas no estándar y con longitudes variables.
+
+## Resumen de la implementación
+
+Se cubren múltiples casos de prueba para la creación de tags con diferentes tipos de entradas.
+Cada escenario verifica si la funcionalidad de crear un tag en Ghost maneja correctamente entradas válidas e inválidas, además de probar datos generados dinámicamente y aleatoriamente para una cobertura más completa.
+Las funciones están implementadas usando una estructura Given, When, Then para facilitar su mantenimiento y reutilización.
+
+
+
+
+
+
+
 ## Entrega Semana 6 
 [Url entrega semana 6](https://github.com/dfzapataUniAndes/Prueba-E2E-en-la-ABP/wiki/Entrega-semana-6)
 
