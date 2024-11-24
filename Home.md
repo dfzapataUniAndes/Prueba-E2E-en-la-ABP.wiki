@@ -47,39 +47,46 @@ EP_15_ALEATORIO | Como administrador inicio sesión, edito el titulo de una pág
 
 
 <!--StartFragment--><h4><strong>Escenarios de prueba de Tag</strong></h4><p>A continuación se describen los 30 escenarios de prueba que cubren diversas situaciones para la creación de tags en Ghost:</p>
-ID | Descripción | Estrategia de Generación de Datos
--- | -- | --
-EP_A1 | Crear un tag válido con datos a-priori | a-priori
-EP_A2 | Crear un tag con nombre vacío (a-priori) | a-priori
-EP_A3 | Crear un tag con caracteres especiales en el nombre (a-priori) | a-priori
-EP_A4 | Crear un tag con descripción muy larga (a-priori) | a-priori
-EP_A5 | Crear un tag con números en el nombre (a-priori) | a-priori
-EP_A6 | Crear un tag con solo espacios en el nombre (a-priori) | a-priori
-EP_A7 | Crear un tag duplicado (a-priori) | a-priori
-EP_A8 | Crear un tag con caracteres Unicode (a-priori) | a-priori
-EP_A9 | Crear un tag con un nombre muy largo (a-priori) | a-priori
-EP_A10 | Crear un tag con una descripción que contiene números (a-priori) | a-priori
-EP_D1 | Crear un tag con datos dinámicos generados con Faker | Faker.js
-EP_D2 | Crear un tag con datos dinámicos generados con Faker | Faker.js
-EP_D3 | Crear un tag con datos dinámicos generados con Faker | Faker.js
-EP_D4 | Crear un tag con datos dinámicos generados con Faker | Faker.js
-EP_D5 | Crear un tag con datos dinámicos generados con Faker | Faker.js
-EP_D6 | Crear un tag con datos dinámicos generados con Faker | Faker.js
-EP_D7 | Crear un tag con datos dinámicos generados con Faker | Faker.js
-EP_D8 | Crear un tag con datos dinámicos generados con Faker | Faker.js
-EP_D9 | Crear un tag con datos dinámicos generados con Faker | Faker.js
-EP_D10 | Crear un tag con datos dinámicos generados con Faker | Faker.js
-EP_R1 | Crear un tag aleatorio generado con Chance | Chance.js
-EP_R2 | Crear un tag aleatorio generado con Chance | Chance.js
-EP_R3 | Crear un tag aleatorio generado con Chance | Chance.js
-EP_R4 | Crear un tag aleatorio generado con Chance | Chance.js
-EP_R5 | Crear un tag aleatorio generado con Chance | Chance.js
-EP_R6 | Crear un tag aleatorio generado con Chance | Chance.js
-EP_R7 | Crear un tag aleatorio generado con Chance | Chance.js
-EP_R8 | Crear un tag aleatorio generado con Chance | Chance.js
-EP_R9 | Crear un tag aleatorio generado con Chance | Chance.js
-EP_R10 | Crear un tag aleatorio generado con Chance | Chance.js
+<html>
+<body>
+<!--StartFragment--><h2><strong>Escenarios de Prueba: Crear Tags</strong></h2>
+ID | Descripción | Funcionalidad | Estrategia de Generación de Datos | Bug reportado
+-- | -- | -- | -- | --
+EP_90_A_PRIORI | Como administrador inicio sesión, creo un tag con título y descripción válidos y lo veo en el listado | Crear Tags | Pool de datos a-priori, datos generados en un archivo JSON | N/A
+EP_91_A_PRIORI | Como administrador inicio sesión, creo un tag sin descripción y lo veo en el listado | Crear Tags | Pool de datos a-priori, datos generados en un archivo JSON | N/A
+EP_92_A_PRIORI | Como administrador inicio sesión, intento crear un tag sin título pero con descripción y valido el error | Crear Tags | Pool de datos a-priori, datos generados en un archivo JSON | N/A
+EP_93_A_PRIORI | Como administrador inicio sesión, intento crear un tag con un título muy largo y valido el error | Crear Tags | Pool de datos a-priori, datos generados en un archivo JSON | N/A
+EP_94_A_PRIORI | Como administrador inicio sesión, creo un tag con caracteres especiales en la descripción y lo veo listado | Crear Tags | Pool de datos a-priori, datos generados en un archivo JSON | N/A
+EP_95_A_PRIORI | Como administrador inicio sesión, creo un tag con emojis en la descripción y lo veo listado | Crear Tags | Pool de datos a-priori, datos generados en un archivo JSON | N/A
+EP_96_A_PRIORI | Como administrador inicio sesión, intento crear un tag con título vacío y caracteres especiales en descripción | Crear Tags | Pool de datos a-priori, datos generados en un archivo JSON | N/A
+EP_97_A_PRIORI | Como administrador inicio sesión, creo un tag con comillas en la descripción y lo veo listado | Crear Tags | Pool de datos a-priori, datos generados en un archivo JSON | N/A
+EP_98_A_PRIORI | Como administrador inicio sesión, creo un tag con descripción vacía y título normal | Crear Tags | Pool de datos a-priori, datos generados en un archivo JSON | N/A
+EP_99_A_PRIORI | Como administrador inicio sesión, creo un tag válido con título y descripción regulares y lo veo listado | Crear Tags | Pool de datos a-priori, datos generados en un archivo JSON | N/A
+EP_100_PSEUDO | Como administrador inicio sesión, creo un tag con título corto y descripción breve | Crear Tags | Pool de datos pseudoaleatorio, generado con faker-schema | N/A
+EP_101_PSEUDO | Como administrador inicio sesión, creo un tag con título normal y descripción normal | Crear Tags | Pool de datos pseudoaleatorio, generado con faker-schema | N/A
+EP_102_PSEUDO | Como administrador inicio sesión, creo un tag con título largo y descripción corta | Crear Tags | Pool de datos pseudoaleatorio, generado con faker-schema | N/A
+EP_103_PSEUDO | Como administrador inicio sesión, creo un tag con título corto y descripción larga | Crear Tags | Pool de datos pseudoaleatorio, generado con faker-schema | N/A
+EP_104_PSEUDO | Como administrador inicio sesión, intento crear un tag con título vacío y descripción pseudoaleatoria | Crear Tags | Pool de datos pseudoaleatorio, generado con faker-schema | N/A
+EP_105_PSEUDO | Como administrador inicio sesión, creo un tag con título pseudoaleatorio y descripción vacía | Crear Tags | Pool de datos pseudoaleatorio, generado con faker-schema | N/A
+EP_106_PSEUDO | Como administrador inicio sesión, creo un tag con caracteres especiales en el título | Crear Tags | Pool de datos pseudoaleatorio, generado con faker-schema | N/A
+EP_107_PSEUDO | Como administrador inicio sesión, creo un tag con caracteres especiales en la descripción | Crear Tags | Pool de datos pseudoaleatorio, generado con faker-schema | N/A
+EP_108_PSEUDO | Como administrador inicio sesión, creo un tag con emojis en el título | Crear Tags | Pool de datos pseudoaleatorio, generado con faker-schema | N/A
+EP_109_PSEUDO | Como administrador inicio sesión, creo un tag con emojis en la descripción | Crear Tags | Pool de datos pseudoaleatorio, generado con faker-schema | N/A
+EP_110_ALEATORIO | Como administrador inicio sesión, creo un tag con título y descripción aleatorios | Crear Tags | Escenario aleatorio, datos generados con faker y semilla aleatoria | N/A
+EP_111_ALEATORIO | Como administrador inicio sesión, creo un tag aleatorio sin descripción | Crear Tags | Escenario aleatorio, datos generados con faker y semilla aleatoria | N/A
+EP_112_ALEATORIO | Como administrador inicio sesión, intento crear un tag aleatorio sin título | Crear Tags | Escenario aleatorio, datos generados con faker y semilla aleatoria | N/A
+EP_113_ALEATORIO | Como administrador inicio sesión, creo un tag con caracteres especiales en el título | Crear Tags | Escenario aleatorio, datos generados con faker y semilla aleatoria | N/A
+EP_114_ALEATORIO | Como administrador inicio sesión, creo un tag con caracteres especiales en la descripción | Crear Tags | Escenario aleatorio, datos generados con faker y semilla aleatoria | N/A
+EP_115_ALEATORIO | Como administrador inicio sesión, creo un tag con emojis en el título | Crear Tags | Escenario aleatorio, datos generados con faker y semilla aleatoria | N/A
+EP_116_ALEATORIO | Como administrador inicio sesión, creo un tag con emojis en la descripción | Crear Tags | Escenario aleatorio, datos generados con faker y semilla aleatoria | N/A
+EP_117_ALEATORIO | Como administrador inicio sesión, intento crear un tag con título muy largo | Crear Tags | Escenario aleatorio, datos generados con faker y semilla aleatoria | N/A
+EP_118_ALEATORIO | Como administrador inicio sesión, intento crear un tag con descripción muy larga | Crear Tags | Escenario aleatorio, datos generados con faker y semilla aleatoria | N/A
+EP_119_ALEATORIO | Como administrador inicio sesión, creo un tag válido con título y descripción regulares | Crear Tags | Escenario aleatorio, datos generados con faker y semilla aleatoria | N/A
+EP_120_ALEATORIO | Como administrador inicio sesión, intento crear un tag con título largo y descripción vacía | Crear Tags | Escenario aleatorio, datos generados con faker y semilla aleatoria | N/A
 
+<!--EndFragment-->
+</body>
+</html>
 
 ## Estrategias utilizadas
 
