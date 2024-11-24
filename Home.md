@@ -47,6 +47,8 @@ EP_15_ALEATORIO | Como administrador inicio sesión, edito el titulo de una pág
 
 
 <!--StartFragment--><h4><strong>Escenarios de prueba de Tag</strong></h4><p>A continuación se describen los 30 escenarios de prueba que cubren diversas situaciones para la creación de tags en Ghost:</p>
+
+<!--StartFragment--><h2><strong>Escenarios de Prueba: Crear Tags</strong></h2>
 <html>
 <body>
 <!--StartFragment--><h2><strong>Escenarios de Prueba: Crear Tags</strong></h2>
@@ -87,6 +89,7 @@ EP_120_ALEATORIO | Como administrador inicio sesión, intento crear un tag con t
 <!--EndFragment-->
 </body>
 </html>
+
 
 ## Estrategias utilizadas
 
