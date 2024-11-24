@@ -4,7 +4,7 @@
 
 [Url entrega semana 7]()
 
-En esta semana se avanzó en la implementación de escenarios de prueba E2E para la funcionalidades en Ghost utilizando Cypress. Se trabajó en la automatización de pruebas utilizando tres estrategias de generación de datos: Pool de datos a-priori, Datos Dinámicos con Faker.js y Escenarios Aleatorios con Chance.js.
+En esta semana se avanzó en la implementación de escenarios de prueba E2E para la funcionalidades en Ghost utilizando Cypress. Se trabajó en la automatización de pruebas utilizando tres estrategias de generación de datos: Pool de datos a-priori, Pool de datos (pseudo) aleatorio dinámico y Escenario aleatorio
 
 ## Listado de funcionalidades 
 
