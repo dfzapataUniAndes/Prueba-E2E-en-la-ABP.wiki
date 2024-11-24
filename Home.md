@@ -43,6 +43,7 @@ EP_13_A_PRIORI | Como administrador inicio sesión, edito el titulo de una pági
 EP_14_PSEUDO | Como administrador inicio sesión, edito el titulo de una página y la veo en el listado | Editar pages | Pool de datos (pseudo) aleatorio dinámico, datos generados consumiendo un api de mockaroo con esquema pages | N/A
 EP_15_ALEATORIO | Como administrador inicio sesión, edito el titulo de una página y la veo en el listado | Editar pages | Escenario aleatorio, datos generados con faker y una semilla aleatoria | N/A
 EP_16_A_PRIORI | Como administrador inicio sesión, creo una página con título que incluyen emoticones en Ghost exitosamente y la veo en el listado de páginas | Crear Pages | Pool de datos a-priori, datos generados en un archivo json | La prueba falla, se reporta el bug https://github.com/dfzapataUniAndes/Prueba-E2E-en-la-ABP/issues/8
+EP_17_ALEATORIO_FRONTERA_SUPERIOR | Como administrador inicio sesión, creo una página con un titulo de 256 caracteres en Ghost y no se habilita la opción de Publish | Crear Pages | Escenario aleatorio, datos generados con faker y una semilla aleatoria | La prueba es exitosa ya que se habilita el botón de publicar, pero no sale ningún mensaje de advertencia, se reporta el bug https://github.com/dfzapataUniAndes/Prueba-E2E-en-la-ABP/issues/12
 
 
 
