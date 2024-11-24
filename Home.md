@@ -50,6 +50,9 @@ EP_20_PSEUDO | Como administrador inicio sesión, creo una página en Ghost, la 
 EP_21_A_PRIORI | Como administrador inicio sesión, creo una página con titulo de caracteres especiales en Ghost exitosamente y la veo en el listado de páginas | Crear Pages | Pool de datos a-priori, datos generados en un archivo json | N/A
 EP_22_PSEUDO | Como administrador inicio sesión, creo una página con titulo de caracteres especiales en Ghost exitosamente y la veo en el listado de páginas | Crear Pages | Pool de datos (pseudo) aleatorio dinámico, datos generados consumiendo un api de mockaroo con esquema pages_naughty | N/A
 EP_23_ALEATORIO | Como administrador inicio sesión, creo una página con titulo de caracteres especiales en Ghost exitosamente y la veo en el listado de páginas | Crear Pages | Escenario aleatorio, datos generados con faker y una semilla aleatoria | La prueba falla, se reporta el bug [Error al ingresar caracteres especiales en el titulo de las pages](https://github.com/dfzapataUniAndes/Prueba-E2E-en-la-ABP/issues/14)
+EP_24_A_PRIORI | Como administrador inicio sesión, creo una página, la público, luego reverso la publicación y la convierto en draft | Crear Pages | Pool de datos a-priori, datos generados en un archivo json | N/A
+EP_25_PSEUDO | Como administrador inicio sesión, creo una página, la público, luego reverso la publicación y la convierto en draft | Crear Pages | Pool de datos (pseudo) aleatorio dinámico, datos generados consumiendo un api de mockaroo con esquema pages | N/A
+EP_26_ALEATORIO | Como administrador inicio sesión, creo una página, la público, luego reverso la publicación y la convierto en draft | Crear Pages | Escenario aleatorio, datos generados con faker y una semilla aleatoria | N/A
 
 <!--StartFragment--><h4><strong>Escenarios de prueba de Post</strong></h4><p>A continuación se describen los 30 escenarios de prueba que cubren diversas situaciones para la creación de posts en Ghost:</p>
 
