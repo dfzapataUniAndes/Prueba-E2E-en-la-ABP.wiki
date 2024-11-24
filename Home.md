@@ -84,26 +84,54 @@ EP_15_ALEATORIO | Como administrador inicio sesión, edito el titulo de una pág
 | EP_119_ALEATORIO  | Como administrador inicio sesión, creo un tag válido con título y descripción regulares                  | Crear Tags        | Escenario aleatorio, datos generados con faker y semilla aleatoria    | N/A                |
 | EP_120_ALEATORIO  | Como administrador inicio sesión, intento crear un tag con título largo y descripción vacía              | Crear Tags        | Escenario aleatorio, datos generados con faker y semilla aleatoria    | N/A                |
 
+## Estrategias Utilizadas
+
+### 1. **Pool de datos a-priori**
+- Se utiliza un archivo `tags.json` con entradas predefinidas que cubren diversos casos válidos e inválidos, como:
+  - Títulos vacíos.
+  - Descripciones vacías.
+  - Títulos o descripciones con caracteres especiales.
+  - Emojis.
+  - Límites de longitud (títulos y descripciones extremadamente largos).
+- Estos datos permiten validar comportamientos esperados en situaciones controladas y reproducibles.
+
+### 2. **Datos dinámicos con Faker.js**
+- Se generan 10 entradas pseudoaleatorias utilizando la librería `faker-schema`.
+- El esquema incluye combinaciones únicas de:
+  - Títulos y descripciones normales.
+  - Casos con caracteres especiales.
+  - Títulos largos o cortos.
+  - Descripciones largas o vacías.
+- Esto permite explorar comportamientos dinámicos manteniendo una estructura predefinida.
+
+### 3. **Escenarios aleatorios con Faker.js**
+- Utilizando `Faker.js` con una semilla aleatoria, se generan 10 entradas completamente aleatorias.
+- Estos datos validan la capacidad de Ghost para manejar:
+  - Datos no estándar.
+  - Combinaciones impredecibles de longitud y contenido.
+- Incluyen títulos y descripciones con valores como emojis, caracteres especiales, y longitudes variables.
 
 
-## Estrategias utilizadas
+## Resumen de la Implementación
 
-Pool de datos a-priori:
+### **Cobertura de Escenarios**
+- Se implementaron múltiples casos de prueba que verifican el manejo de entradas válidas e inválidas durante la creación de tags en Ghost.
+- Los escenarios prueban:
+  - Casos a-priori predefinidos para comportamientos esperados.
+  - Entradas pseudoaleatorias para variabilidad controlada.
+  - Datos completamente aleatorios para escenarios impredecibles.
 
-Utiliza un archivo aprioriData.js con entradas predefinidas que cubren casos válidos e inválidos como nombres vacíos, caracteres especiales, duplicados, etc.
+### **Validaciones Incluidas**
+- Verificar que los tags se creen correctamente con entradas válidas.
+- Asegurar que se muestren errores al intentar crear tags con entradas inválidas (p. ej., títulos vacíos, descripciones muy largas).
+- Validar que los tags creados se visualicen correctamente en el listado.
 
-## Datos Dinámicos con Faker.js:
-
-Se generan 10 entradas de tags con nombres y descripciones aleatorias usando la librería Faker.js para crear datos dinámicos de forma sencilla.
-Escenarios Aleatorios con Chance.js:
-
-Utilizando la librería Chance.js, se generan 10 entradas de datos aleatorios para validar la capacidad de Ghost para manejar tags con entradas no estándar y con longitudes variables.
-
-## Resumen de la implementación
-
-Se cubren múltiples casos de prueba para la creación de tags con diferentes tipos de entradas.
-Cada escenario verifica si la funcionalidad de crear un tag en Ghost maneja correctamente entradas válidas e inválidas, además de probar datos generados dinámicamente y aleatoriamente para una cobertura más completa.
-Las funciones están implementadas usando una estructura Given, When, Then para facilitar su mantenimiento y reutilización.
+### **Estructura del Código**
+- Las pruebas están organizadas en una estructura **Given, When, Then**:
+  - **Given**: Configura el entorno inicial (p. ej., iniciar sesión, navegar a la página de tags).
+  - **When**: Realiza las acciones necesarias (p. ej., crear un tag, completar el formulario).
+  - **Then**: Verifica el resultado esperado (p. ej., validar el error o la creación exitosa del tag).
+- Esto facilita el mantenimiento, la reutilización de pasos, y asegura la claridad en las pruebas.
 
 
 
