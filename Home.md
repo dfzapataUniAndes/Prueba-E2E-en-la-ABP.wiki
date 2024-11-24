@@ -27,21 +27,21 @@ Desde la vista principal de Tags existe la opción de crear un nuevo tag, la cua
 
 ID | Descripción | Funcionalidad | Estrategia de Generación de Datos | Bug reportado
 -- | -- | -- | -- | --
-EP_01_A_PRIORI | Como administrador inicio sesión, creo una página en Ghost exitosamente y la veo en el listado de páginas | Crear Pages | Pool de datos a-priori | N/A
-EP_02_PSEUDO | Como administrador inicio sesión, creo una página en Ghost exitosamente y la veo en el listado de páginas | Crear Pages | Pool de datos (pseudo) aleatorio dinámico | N/A
-EP_03_ALEATORIO | Como administrador inicio sesión, creo una página en Ghost exitosamente y la veo en el listado de páginas | Crear Pages | Escenario aleatorio | N/A
-EP_04_A_PRIORI | Como administrador inicio sesión, creo una página con una imagen por defecto y la visualizo luego de creada | Crear Pages | Pool de datos a-priori | N/A
-EP_05_PSEUDO | Como administrador inicio sesión, creo una página con una imagen por defecto y la visualizo luego de creada | Crear Pages | Pool de datos (pseudo) aleatorio dinámico | N/A
-EP_06_ALEATORIO | Como administrador inicio sesión, creo una página con una imagen por defecto y la visualizo luego de creada | Crear Pages | Escenario aleatorio | N/A
-EP_07_A_PRIORI | Como administrador inicio sesión, creo una página como borrador y la visualizo en el listado de páginas como draft | Crear Pages | Pool de datos a-priori | N/A
-EP_08_PSEUDO | Como administrador inicio sesión, creo una página como borrador y la visualizo en el listado de páginas como draft | Crear Pages | Pool de datos (pseudo) aleatorio dinámico | N/A
-EP_09_ALEATORIO | Como administrador inicio sesión, creo una página como borrador y la visualizo en el listado de páginas como draft | Crear Pages | Escenario aleatorio | N/A
-EP_10_A_PRIORI | Como administrador inicio sesión, intento crear y hacer preview de una página en Ghost sin contenido y valido el draft generado | Crear Pages | Pool de datos a-priori | N/A
-EP_11_PSEUDO | Como administrador inicio sesión, intento crear y hacer preview de una página en Ghost sin contenido y valido el draft generado | Crear Pages | Pool de datos (pseudo) aleatorio dinámico | N/A
-EP_12_ALEATORIO | Como administrador inicio sesión, intento crear y hacer preview de una página en Ghost sin contenido y valido el draft generado | Crear Pages | Escenario aleatorio | N/A
-EP_13_A_PRIORI | Como administrador inicio sesión, edito el titulo de una página y la veo en el listado | Editar pages | Pool de datos a-priori | N/A
-EP_14_PSEUDO | Como administrador inicio sesión, edito el titulo de una página y la veo en el listado | Editar pages | Pool de datos (pseudo) aleatorio dinámico | N/A
-EP_15_ALEATORIO | Como administrador inicio sesión, edito el titulo de una página y la veo en el listado | Editar pages | Escenario aleatorio | N/A
+EP_01_A_PRIORI | Como administrador inicio sesión, creo una página en Ghost exitosamente y la veo en el listado de páginas | Crear Pages | Pool de datos a-priori, datos generados en un archivo json | N/A
+EP_02_PSEUDO | Como administrador inicio sesión, creo una página en Ghost exitosamente y la veo en el listado de páginas | Crear Pages | Pool de datos (pseudo) aleatorio dinámico, datos generados consumiendo un api de mockaroo con esquema pages | N/A
+EP_03_ALEATORIO | Como administrador inicio sesión, creo una página en Ghost exitosamente y la veo en el listado de páginas | Crear Pages | Escenario aleatorio, datos generados con faker y una semilla aleatoria | N/A
+EP_04_A_PRIORI | Como administrador inicio sesión, creo una página con una imagen por defecto y la visualizo luego de creada | Crear Pages | Pool de datos a-priori, datos generados en un archivo json | N/A
+EP_05_PSEUDO | Como administrador inicio sesión, creo una página con una imagen por defecto y la visualizo luego de creada | Crear Pages | Pool de datos (pseudo) aleatorio dinámico, datos generados consumiendo un api de mockaroo con esquema pages | N/A
+EP_06_ALEATORIO | Como administrador inicio sesión, creo una página con una imagen por defecto y la visualizo luego de creada | Crear Pages | Escenario aleatorio, datos generados con faker y una semilla aleatoria | N/A
+EP_07_A_PRIORI | Como administrador inicio sesión, creo una página como borrador y la visualizo en el listado de páginas como draft | Crear Pages | Pool de datos a-priori, datos generados en un archivo json | N/A
+EP_08_PSEUDO | Como administrador inicio sesión, creo una página como borrador y la visualizo en el listado de páginas como draft | Crear Pages | Pool de datos (pseudo) aleatorio dinámico, datos generados consumiendo un api de mockaroo con esquema pages | N/A
+EP_09_ALEATORIO | Como administrador inicio sesión, creo una página como borrador y la visualizo en el listado de páginas como draft | Crear Pages | Escenario aleatorio, datos generados con faker y una semilla aleatoria | N/A
+EP_10_A_PRIORI | Como administrador inicio sesión, intento crear y hacer preview de una página en Ghost sin contenido y valido el draft generado | Crear Pages | Pool de datos a-priori, datos generados en un archivo json | N/A
+EP_11_PSEUDO | Como administrador inicio sesión, intento crear y hacer preview de una página en Ghost sin contenido y valido el draft generado | Crear Pages | Pool de datos (pseudo) aleatorio dinámico, datos generados consumiendo un api de mockaroo con esquema pages | N/A
+EP_12_ALEATORIO | Como administrador inicio sesión, intento crear y hacer preview de una página en Ghost sin contenido y valido el draft generado | Crear Pages | Escenario aleatorio, datos generados con faker y una semilla aleatoria | N/A
+EP_13_A_PRIORI | Como administrador inicio sesión, edito el titulo de una página y la veo en el listado | Editar pages | Pool de datos a-priori, datos generados en un archivo json | N/A
+EP_14_PSEUDO | Como administrador inicio sesión, edito el titulo de una página y la veo en el listado | Editar pages | Pool de datos (pseudo) aleatorio dinámico, datos generados consumiendo un api de mockaroo con esquema pages | N/A
+EP_15_ALEATORIO | Como administrador inicio sesión, edito el titulo de una página y la veo en el listado | Editar pages | Escenario aleatorio, datos generados con faker y una semilla aleatoria | N/A
 
 
 
