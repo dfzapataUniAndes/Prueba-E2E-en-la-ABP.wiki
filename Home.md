@@ -23,6 +23,29 @@ Desde la vista de Posts se encuentra el botón de Crear nuevo Post, el cual mues
 ### Crear Tag
 Desde la vista principal de Tags existe la opción de crear un nuevo tag, la cual lleva a una nueva vista en la cual se puede agregar datos cómo Nombre, Color, imagen del tag, slug, descripción, y unas opciones de contenido extra para optimización de motores de búsqueda como Meta data, X card, Facebook Card, Inyección de código. 
 
+## Estrategias usadas en los escenarios
+
+ID | Descripción | Funcionalidad | Estrategia de Generación de Datos | Bug reportado
+-- | -- | -- | -- | --
+EP_01_A_PRIORI | Como administrador inicio sesión, creo una página en Ghost exitosamente y la veo en el listado de páginas | Crear Pages | Pool de datos a-priori | N/A
+EP_02_PSEUDO | Como administrador inicio sesión, creo una página en Ghost exitosamente y la veo en el listado de páginas | Crear Pages | Pool de datos (pseudo) aleatorio dinámico | N/A
+EP_03_ALEATORIO | Como administrador inicio sesión, creo una página en Ghost exitosamente y la veo en el listado de páginas | Crear Pages | Escenario aleatorio | N/A
+EP_04_A_PRIORI | Como administrador inicio sesión, creo una página con una imagen por defecto y la visualizo luego de creada | Crear Pages | Pool de datos a-priori | N/A
+EP_05_PSEUDO | Como administrador inicio sesión, creo una página con una imagen por defecto y la visualizo luego de creada | Crear Pages | Pool de datos (pseudo) aleatorio dinámico | N/A
+EP_06_ALEATORIO | Como administrador inicio sesión, creo una página con una imagen por defecto y la visualizo luego de creada | Crear Pages | Escenario aleatorio | N/A
+EP_07_A_PRIORI | Como administrador inicio sesión, creo una página como borrador y la visualizo en el listado de páginas como draft | Crear Pages | Pool de datos a-priori | N/A
+EP_08_PSEUDO | Como administrador inicio sesión, creo una página como borrador y la visualizo en el listado de páginas como draft | Crear Pages | Pool de datos (pseudo) aleatorio dinámico | N/A
+EP_09_ALEATORIO | Como administrador inicio sesión, creo una página como borrador y la visualizo en el listado de páginas como draft | Crear Pages | Escenario aleatorio | N/A
+EP_10_A_PRIORI | Como administrador inicio sesión, intento crear y hacer preview de una página en Ghost sin contenido y valido el draft generado | Crear Pages | Pool de datos a-priori | N/A
+EP_11_PSEUDO | Como administrador inicio sesión, intento crear y hacer preview de una página en Ghost sin contenido y valido el draft generado | Crear Pages | Pool de datos (pseudo) aleatorio dinámico | N/A
+EP_12_ALEATORIO | Como administrador inicio sesión, intento crear y hacer preview de una página en Ghost sin contenido y valido el draft generado | Crear Pages | Escenario aleatorio | N/A
+EP_13_A_PRIORI | Como administrador inicio sesión, edito el titulo de una página y la veo en el listado | Editar pages | Pool de datos a-priori | N/A
+EP_14_PSEUDO | Como administrador inicio sesión, edito el titulo de una página y la veo en el listado | Editar pages | Pool de datos (pseudo) aleatorio dinámico | N/A
+EP_15_ALEATORIO | Como administrador inicio sesión, edito el titulo de una página y la veo en el listado | Editar pages | Escenario aleatorio | N/A
+
+
+
+
 <!--StartFragment--><h4><strong>Escenarios de prueba de Tag</strong></h4><p>A continuación se describen los 30 escenarios de prueba que cubren diversas situaciones para la creación de tags en Ghost:</p>
 ID | Descripción | Estrategia de Generación de Datos
 -- | -- | --
