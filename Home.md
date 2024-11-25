@@ -6,24 +6,8 @@
 
 En esta semana se avanzó en la implementación de escenarios de prueba E2E para la funcionalidades en Ghost utilizando Cypress. Se trabajó en la automatización de pruebas utilizando tres estrategias de generación de datos: Pool de datos a-priori, Pool de datos (pseudo) aleatorio dinámico y Escenario aleatorio
 
-## Listado de funcionalidades 
-
-### Crear Pages 
-Desde la vista principal de pages existe la opción de crear una nueva Página, la cual lleva a una nueva vista en la cual se puede agregar una imagen introductoria, un título, y un texto para el contenido.  A la derecha de esta vista se puede desplegar un menú con las siguientes configuraciones: URL del post, fecha de publicación, Tags, Acceso al post, Síntesis del contenido, Autores del post, Destacar este post, Historia del Post, Inyección de código, Google meta data, X Card, Facebook card, Atajos del teclado. 
-
-### Editar Pages 
-Desde la vista de Pages al hacer clic en una página, se pueden ver los detalles del post ya creado y así editar los diferentes detalles o configuraciones previamente creados. 
-
-### Crear Member
-El administrador de ghost puede crear miembros del sitio web para que puedan subscribirse y recibir anuncios de los posts que se crean, indicando un Name, email, labels, note, además de suscribirlo a newsletters. 
-
-### Crear Post
-Desde la vista de Posts se encuentra el botón de Crear nuevo Post, el cual muestra una nueva vista en donde se puede agregar una imagen principal para cada post, un Título, y el texto del contenido. A la derecha de esta vista se puede desplegar un menú con las siguientes configuraciones: URL del post, fecha de publicación, Tags, Acceso al post, Síntesis del contenido, Autores del post, Destacar este post, Historia del Post, Inyección de código, Google meta data, X Card, Facebook card, Atajos del teclado. 
-
-### Crear Tag
-Desde la vista principal de Tags existe la opción de crear un nuevo tag, la cual lleva a una nueva vista en la cual se puede agregar datos cómo Nombre, Color, imagen del tag, slug, descripción, y unas opciones de contenido extra para optimización de motores de búsqueda como Meta data, X card, Facebook Card, Inyección de código. 
-
-## Estrategias usadas en los escenarios
+## Escenarios de prueba de pages
+A continuación se describen los 30 escenarios de prueba que cubren diversas situaciones para la creación y edición de pages en Ghost:
 
 ID | Descripción | Funcionalidad | Estrategia de Generación de Datos | Bug reportado
 -- | -- | -- | -- | --
@@ -58,7 +42,8 @@ EP_28_PSEUDO | Como administrador inicio sesión, edito el titulo de una página
 EP_29_ALEATORIO | Como administrador inicio sesión, edito el titulo de una página, agrego una imagen y la veo en el listado | Editar Pages | Escenario aleatorio, datos generados con faker y una semilla aleatoria | N/A
 EP_30_ALEATORIO | Como administrador inicio sesión, edito el titulo de una página con 256 caracteres y se muestra el error Update failed | Editar Pages | Escenario aleatorio, datos generados con faker y una semilla aleatoria | N/A
 
-<!--StartFragment--><h4><strong>Escenarios de prueba de Post</strong></h4><p>A continuación se describen los 30 escenarios de prueba que cubren diversas situaciones para la creación de posts en Ghost:</p>
+## Escenarios de prueba de Post
+A continuación se describen los 30 escenarios de prueba que cubren diversas situaciones para la creación de posts en Ghost:
 
 | ID             | Descripción                                                                                                      | Funcionalidad   | Estrategia de Generación de Datos                                      | Bug reportado                                                                                         |
 | -------------- | ---------------------------------------------------------------------------------------------------------------- | --------------- | ---------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------- |
@@ -93,9 +78,8 @@ EP_30_ALEATORIO | Como administrador inicio sesión, edito el titulo de una pág
 | EP_59_PSEUDO   | Como administrador inicio sesión, creo un post en Ghost con título y contenido generados pseudo aleatoriamente mezclando caracteres especiales y alfanuméricos mezclados. Luego lo veo en el listado de posts.                                       | Crear Posts     | Pool de datos pseudoaleatorio, datos generados con datos mínimos       | N/A                 |
 | EP_60_ALEATORIO| Como administrador inicio sesión, creo un post en Ghost con título y contenido generados completamente aleatorios mezclando caracteres especiales y alfanuméricos mezclados. Luego lo veo en el listado de posts.      | Crear Posts     | Escenario aleatorio, datos generados con Faker.js semilla aleatoria y caracteres especiales con BLNs | N/A                                                                                                   |
 
-<!--StartFragment--><h4><strong>Escenarios de prueba de Tag</strong></h4><p>A continuación se describen los 30 escenarios de prueba que cubren diversas situaciones para la creación de tags en Ghost:</p>
-
-## Escenarios de Prueba: Crear Tags
+## Escenarios de prueba de Tags
+A continuación se describen los 30 escenarios de prueba que cubren diversas situaciones para la creación de tags en Ghost:</p>
 
 | **ID**           | **Descripción**                                                                                             | **Funcionalidad** | **Estrategia de Generación de Datos**                                | **Bug reportado** |
 |-------------------|-------------------------------------------------------------------------------------------------------------|-------------------|------------------------------------------------------------------------|--------------------|
@@ -134,7 +118,7 @@ EP_30_ALEATORIO | Como administrador inicio sesión, edito el titulo de una pág
 ## Estrategias Utilizadas
 
 ### 1. **Pool de datos a-priori**
-- Se utiliza un archivo `tags.json` con entradas predefinidas que cubren diversos casos válidos e inválidos, como:
+- Se utilizan archivos `tags.json`, `pages.json`, `pages.json`, `pages_naughty.json`, `members-a-priori.json` con entradas predefinidas que cubren diversos casos válidos e inválidos, como:
   - Títulos vacíos.
   - Descripciones vacías.
   - Títulos o descripciones con caracteres especiales.
@@ -142,45 +126,67 @@ EP_30_ALEATORIO | Como administrador inicio sesión, edito el titulo de una pág
   - Límites de longitud (títulos y descripciones extremadamente largos).
 - Estos datos permiten validar comportamientos esperados en situaciones controladas y reproducibles.
 
-### 2. **Datos dinámicos con Faker.js**
-- Se generan 10 entradas pseudoaleatorias utilizando la librería `faker-schema`.
+### 2. **Pool de datos (pseudo) aleatorio dinámico**
+- Se generan entradas pseudoaleatorias utilizando la librería `faker-schema`.
 - El esquema incluye combinaciones únicas de:
   - Títulos y descripciones normales.
   - Casos con caracteres especiales.
   - Títulos largos o cortos.
   - Descripciones largas o vacías.
 - Esto permite explorar comportamientos dinámicos manteniendo una estructura predefinida.
+- También se hizo uso de schemes de mockaroo los cuales se consumen por el api en cada ejecución de los escenarios
 
 ### 3. **Escenarios aleatorios con Faker.js**
-- Utilizando `Faker.js` con una semilla aleatoria, se generan 10 entradas completamente aleatorias.
+- Utilizando `Faker.js` con una semilla aleatoria, se generan entradas completamente aleatorias.
 - Estos datos validan la capacidad de Ghost para manejar:
   - Datos no estándar.
   - Combinaciones impredecibles de longitud y contenido.
 - Incluyen títulos y descripciones con valores como emojis, caracteres especiales, y longitudes variables.
 
-
 ## Resumen de la Implementación
 
 ### **Cobertura de Escenarios**
-- Se implementaron múltiples casos de prueba que verifican el manejo de entradas válidas e inválidas durante la creación de tags en Ghost.
+- Se implementaron múltiples casos de prueba que verifican el manejo de entradas válidas e inválidas durante funcionalidades de pages, tags, posts y members en Ghost.
 - Los escenarios prueban:
   - Casos a-priori predefinidos para comportamientos esperados.
   - Entradas pseudoaleatorias para variabilidad controlada.
   - Datos completamente aleatorios para escenarios impredecibles.
 
 ### **Validaciones Incluidas**
-- Verificar que los tags se creen correctamente con entradas válidas.
-- Asegurar que se muestren errores al intentar crear tags con entradas inválidas (p. ej., títulos vacíos, descripciones muy largas).
-- Validar que los tags creados se visualicen correctamente en el listado.
+- Verificar que los recursis se creen correctamente con entradas válidas.
+- Asegurar que se muestren errores al intentar crear recursos con entradas inválidas (p. ej., títulos vacíos, descripciones muy largas).
+- Validar que los recursos creados se visualicen correctamente en el listado.
 
 ### **Estructura del Código**
 - Las pruebas están organizadas en una estructura **Given, When, Then**:
-  - **Given**: Configura el entorno inicial (p. ej., iniciar sesión, navegar a la página de tags).
-  - **When**: Realiza las acciones necesarias (p. ej., crear un tag, completar el formulario).
-  - **Then**: Verifica el resultado esperado (p. ej., validar el error o la creación exitosa del tag).
+  - **Given**: Configura el entorno inicial (p. ej., iniciar sesión, navegar a la página de recursos).
+  - **When**: Realiza las acciones necesarias (p. ej., crear un recurso, completar el formulario).
+  - **Then**: Verifica el resultado esperado (p. ej., validar el error o la creación exitosa del recurso).
 - Esto facilita el mantenimiento, la reutilización de pasos, y asegura la claridad en las pruebas.
 
+## Defectos por manejo de datos inválidos
 
+Se encontraron 10 defectos en la ejecución de las pruebas 
+[Registro de incidencias](https://github.com/dfzapataUniAndes/Prueba-E2E-en-la-ABP/issues)
+
+![image](https://github.com/user-attachments/assets/24433e94-2a94-4c87-899a-8cb2ff6d22ff)
+
+## Listado de funcionalidades probadas
+
+### Crear Pages 
+Desde la vista principal de pages existe la opción de crear una nueva Página, la cual lleva a una nueva vista en la cual se puede agregar una imagen introductoria, un título, y un texto para el contenido.  A la derecha de esta vista se puede desplegar un menú con las siguientes configuraciones: URL del post, fecha de publicación, Tags, Acceso al post, Síntesis del contenido, Autores del post, Destacar este post, Historia del Post, Inyección de código, Google meta data, X Card, Facebook card, Atajos del teclado. 
+
+### Editar Pages 
+Desde la vista de Pages al hacer clic en una página, se pueden ver los detalles del post ya creado y así editar los diferentes detalles o configuraciones previamente creados. 
+
+### Crear Member
+El administrador de ghost puede crear miembros del sitio web para que puedan subscribirse y recibir anuncios de los posts que se crean, indicando un Name, email, labels, note, además de suscribirlo a newsletters. 
+
+### Crear Post
+Desde la vista de Posts se encuentra el botón de Crear nuevo Post, el cual muestra una nueva vista en donde se puede agregar una imagen principal para cada post, un Título, y el texto del contenido. A la derecha de esta vista se puede desplegar un menú con las siguientes configuraciones: URL del post, fecha de publicación, Tags, Acceso al post, Síntesis del contenido, Autores del post, Destacar este post, Historia del Post, Inyección de código, Google meta data, X Card, Facebook card, Atajos del teclado. 
+
+### Crear Tag
+Desde la vista principal de Tags existe la opción de crear un nuevo tag, la cual lleva a una nueva vista en la cual se puede agregar datos cómo Nombre, Color, imagen del tag, slug, descripción, y unas opciones de contenido extra para optimización de motores de búsqueda como Meta data, X card, Facebook Card, Inyección de código. 
 
 ## Entrega Semana 6 
 [Url entrega semana 6](https://github.com/dfzapataUniAndes/Prueba-E2E-en-la-ABP/wiki/Entrega-semana-6)
