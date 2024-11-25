@@ -134,7 +134,7 @@ A continuación se describen los 30 escenarios de prueba que cubren diversas sit
   - Títulos largos o cortos.
   - Descripciones largas o vacías.
 - Esto permite explorar comportamientos dinámicos manteniendo una estructura predefinida.
-- También se hizo uso de schemes de mockaroo los cuales se consumen por el api en cada ejecución de los escenarios
+- También se hizo uso de schemes de `mockaro`o los cuales se consumen por el api en cada ejecución de los escenarios
 
 ### 3. **Escenarios aleatorios con Faker.js**
 - Utilizando `Faker.js` con una semilla aleatoria, se generan entradas completamente aleatorias.
