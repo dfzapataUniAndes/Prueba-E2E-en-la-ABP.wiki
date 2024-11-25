@@ -78,6 +78,43 @@ A continuación se describen los 30 escenarios de prueba que cubren diversas sit
 | EP_59_PSEUDO   | Como administrador inicio sesión, creo un post en Ghost con título y contenido generados pseudo aleatoriamente mezclando caracteres especiales y alfanuméricos mezclados. Luego lo veo en el listado de posts.                                       | Crear Posts     | Pool de datos pseudoaleatorio, datos generados con datos mínimos       | N/A                 |
 | EP_60_ALEATORIO| Como administrador inicio sesión, creo un post en Ghost con título y contenido generados completamente aleatorios mezclando caracteres especiales y alfanuméricos mezclados. Luego lo veo en el listado de posts.      | Crear Posts     | Escenario aleatorio, datos generados con Faker.js semilla aleatoria y caracteres especiales con BLNs | N/A                                                                                                   |
 
+## Escenarios de prueba de Members
+
+ID | Descripción | Funcionalidad | Estrategia de Generación de Datos | Bug reportado
+-- | ----- | -- | -- | --
+EP_61_A_PRIORI | Como administrador de Ghost, creo un nuevo Member con el campo de Email | Crear Member | Pool de datos a-priori, datos generados en un archivo json | N/A
+EP_62_PSEUDO | Como administrador de Ghost, creo un nuevo Member con el campo de Email | Crear Member | Pseudo-aleatorio | N/A
+EP_63_ALEATORIO | Como administrador de Ghost, creo un nuevo Member con el campo de Email | Crear Member | Aleatorio | N/A
+EP_64_A_PRIORI | Como administrador de Ghost, creo un nuevo Member con el campo de Email y Name | Crear Member | Pool de datos a-priori, datos generados en un archivo json | N/A
+EP_65_PSEUDO | Como administrador de Ghost, creo un nuevo Member con el campo de Email y Name | Crear Member | Pseudo-aleatorio | N/A
+EP_66_ALEATORIO | Como administrador de Ghost, creo un nuevo Member con el campo de Email y Name | Crear Member | Aleatorio | N/A
+EP_67_A_PRIORI | Como administrador de Ghost, creo un nuevo Member con el campo de Email, Name y Labels | Crear Member | Pool de datos a-priori, datos generados en un archivo json | N/A
+EP_68_PSEUDO | Como administrador de Ghost, creo un nuevo Member con el campo de Email, Name y Labels | Crear Member | Pseudo-aleatorio | N/A
+EP_69_ALEATORIO | Como administrador de Ghost, creo un nuevo Member con el campo de Email, Name y Labels | Crear Member | Aleatorio | N/A
+EP_70_A_PRIORI | Como administrador de Ghost, creo un nuevo Member con el campo de Email, Name, Labels y Note | Crear Member | Pool de datos a-priori, datos generados en un archivo json | N/A
+EP_71_PSEUDO | Como administrador de Ghost, creo un nuevo Member con el campo de Email, Name, Labels y Note | Crear Member | Pseudo-aleatorio | N/A
+EP_72_ALEATORIO | Como administrador de Ghost, creo un nuevo Member con el campo de Email, Name, Labels y Note | Crear Member | Aleatorio | N/A
+EP_73_FRONTERA_SUPERIOR_A_PRIORI | Como administrador de Ghost, al crear un nuevo Member con el campo de Name con más de 191 caracteres debe aparecer el error "Name cannot be longer than 191 characters." | Crear Member | Pool de datos a-priori, datos generados en un archivo json | N/A
+EP_74_FRONTERA_SUPERIOR_A_PRIORI | Como administrador de Ghost, al crear un nuevo Member con el campo de Email con más de 65 caracteres debe aparecer el error de "Invalid Email". | Crear Member | Pool de datos a-priori, datos generados en un archivo json | N/A
+EP_75_FRONTERA_SUPERIOR_A_PRIORI | Como administrador de Ghost, al crear un nuevo Member con un Label con más de 191 caracteres debe aparecer el error de "Validation failed for label". | Crear Member | Pool de datos a-priori, datos generados en un archivo json | N/A
+EP_76_FRONTERA_SUPERIOR_A_PRIORI | Como administrador de Ghost, al crear un nuevo Member con el campo de notas con más de 500 caracteres debe aparecer el error de "Note is too long." | Crear Member | Pool de datos a-priori, datos generados en un archivo json | N/A
+EP_77_FRONTERA_SUPERIOR_PSEUDO | Como administrador de Ghost, al crear un nuevo Member con el campo de Name con más de 191 caracteres debe aparecer el error "Name cannot be longer than 191 characters." | Crear Member | Pseudo-aleatorio | N/A
+EP_78_FRONTERA_SUPERIOR_PSEUDO | Como administrador de Ghost, al crear un nuevo Member con el campo de Email con más de 191 caracteres debe aparecer el error de "Invalid Email". | Crear Member | Pseudo-aleatorio | https://github.com/dfzapataUniAndes/Prueba-E2E-en-la-ABP/issues/16
+EP_79_FRONTERA_SUPERIOR_PSEUDO | Como administrador de Ghost, al crear un nuevo Member con un Label con más de 191 caracteres debe aparecer el error de "Validation failed for label". | Crear Member | Pseudo-aleatorio | https://github.com/dfzapataUniAndes/Prueba-E2E-en-la-ABP/issues/17
+EP_80_FRONTERA_SUPERIOR_PSEUDO | Como administrador de Ghost, al crear un nuevo Member con el campo de notas con más de 500 caracteres debe aparecer el error de "Note is too long." | Crear Member | Pseudo-aleatorio | N/A
+EP_81_FRONTERA_SUPERIOR_ALEATORIO | Como administrador de Ghost, al crear un nuevo Member con el campo de Name con más de 191 caracteres debe aparecer el error "Name cannot be longer than 191 characters." | Crear Member | Aleatorio | https://github.com/dfzapataUniAndes/Prueba-E2E-en-la-ABP/issues/18
+EP_82_FRONTERA_SUPERIOR_ALEATORIO | Como administrador de Ghost, al crear un nuevo Member con el campo de Email con más de 65 caracteres debe aparecer el error de "Invalid Email". | Crear Member | Aleatorio | N/A
+EP_83_FRONTERA_SUPERIOR_ALEATORIO | Como administrador de Ghost, al crear un nuevo Member con un Label con más de 191 caracteres debe aparecer el error de "Validation failed for label". | Crear Member | Aleatorio | N/A
+EP_84_FRONTERA_SUPERIOR_ALEATORIO | Como administrador de Ghost, al crear un nuevo Member con el campo de notas con más de 500 caracteres debe aparecer el error de "Note is too long." | Crear Member | Aleatorio | N/A
+EP_85_A_PRIORI | Como administrador de Ghost, al crear un nuevo Member con caracteres especiales en el campo de Email debe aparecer el error "Invalid Email". | Crear Member | Pool de datos a-priori, datos generados en un archivo json | N/A
+EP_86_PSEUDO | Como administrador de Ghost, al crear un nuevo Member con caracteres especiales en el campo de Email debe aparecer el error "Invalid Email". | Crear Member | Pseudo-aleatorio | N/A
+EP_87_ALEATORIO | Como administrador de Ghost, al crear un nuevo Member con caracteres especiales en el campo de Email debe aparecer el error "Invalid Email". | Crear Member | Aleatorio | N/A
+EP_88_PSEUDO | Como administrador de Ghost, al crear un nuevo Member con el campo de Name con más de 100 caracteres el botón de Save y el formulario deben ser visibles | Crear Member | Pseudo-aleatorio | N/A
+EP_89_PSEUDO | Como administrador de Ghost, al crear un miembro en Ghost sin email y hago clic en guardar aparece el error "Please enter an email". | Crear Member | Pseudo-aleatorio | N/A
+EP_90_ALEATORIO | Como administrador de Ghost, al crear un miembro en Ghost sin email y hago clic en guardar aparece el error "Please enter an email". | Crear Member | Aleatorio | N/A
+
+
+
 ## Escenarios de prueba de Tags
 A continuación se describen los 30 escenarios de prueba que cubren diversas situaciones para la creación de tags en Ghost:</p>
 
