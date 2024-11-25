@@ -203,7 +203,7 @@ A continuación se describen los 30 escenarios de prueba que cubren diversas sit
 
 ## Defectos por manejo de datos inválidos
 
-Se encontraron 10 defectos en la ejecución de las pruebas 
+Se encontraron 11 defectos en la ejecución de las pruebas 
 [Registro de incidencias](https://github.com/dfzapataUniAndes/Prueba-E2E-en-la-ABP/issues)
 
 ![image](https://github.com/user-attachments/assets/24433e94-2a94-4c87-899a-8cb2ff6d22ff)
