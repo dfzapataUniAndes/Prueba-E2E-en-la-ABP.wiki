@@ -53,6 +53,10 @@ EP_23_ALEATORIO | Como administrador inicio sesión, creo una página con titulo
 EP_24_A_PRIORI | Como administrador inicio sesión, creo una página, la público, luego reverso la publicación y la convierto en draft | Crear Pages | Pool de datos a-priori, datos generados en un archivo json | N/A
 EP_25_PSEUDO | Como administrador inicio sesión, creo una página, la público, luego reverso la publicación y la convierto en draft | Crear Pages | Pool de datos (pseudo) aleatorio dinámico, datos generados consumiendo un api de mockaroo con esquema pages | N/A
 EP_26_ALEATORIO | Como administrador inicio sesión, creo una página, la público, luego reverso la publicación y la convierto en draft | Crear Pages | Escenario aleatorio, datos generados con faker y una semilla aleatoria | N/A
+EP_27_A_PRIORI | Como administrador inicio sesión, edito el titulo de una página, agrego una imagen y la veo en el listado | Editar Pages | Pool de datos a-priori, datos generados en un archivo json | N/A
+EP_28_PSEUDO | Como administrador inicio sesión, edito el titulo de una página, agrego una imagen y la veo en el listado | Editar Pages | Pool de datos (pseudo) aleatorio dinámico, datos generados consumiendo un api de mockaroo con esquema pages | N/A
+EP_29_ALEATORIO | Como administrador inicio sesión, edito el titulo de una página, agrego una imagen y la veo en el listado | Editar Pages | Escenario aleatorio, datos generados con faker y una semilla aleatoria | N/A
+EP_30_ALEATORIO | Como administrador inicio sesión, edito el titulo de una página con 256 caracteres y se muestra el error Update failed | Editar Pages | Escenario aleatorio, datos generados con faker y una semilla aleatoria | N/A
 
 <!--StartFragment--><h4><strong>Escenarios de prueba de Post</strong></h4><p>A continuación se describen los 30 escenarios de prueba que cubren diversas situaciones para la creación de posts en Ghost:</p>
 
