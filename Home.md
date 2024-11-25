@@ -153,7 +153,7 @@ A continuación se describen los 30 escenarios de prueba que cubren diversas sit
   - Datos completamente aleatorios para escenarios impredecibles.
 
 ### **Validaciones Incluidas**
-- Verificar que los recursis se creen correctamente con entradas válidas.
+- Verificar que los recursos se creen correctamente con entradas válidas.
 - Asegurar que se muestren errores al intentar crear recursos con entradas inválidas (p. ej., títulos vacíos, descripciones muy largas).
 - Validar que los recursos creados se visualicen correctamente en el listado.
 
