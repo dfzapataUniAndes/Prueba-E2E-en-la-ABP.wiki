@@ -1,5 +1,25 @@
 # Welcome to the Prueba-E2E-en-la-ABP wiki!
 
+
+## Entrega Semana 8
+
+# Escenarios de Edición y Eliminación de Tags
+
+| **ID**           | **Descripción**                                                                                             | **Funcionalidad**      | **Estrategia de Generación de Datos**                                | **Bug Reportado** |
+|-------------------|-------------------------------------------------------------------------------------------------------------|-------------------------|------------------------------------------------------------------------|--------------------|
+| EP_151_EDIT       | Editar un tag cambiando solo el título                                                                      | Editar Tags             | Título original y nuevo generados manualmente                         | N/A                |
+| EP_152_EDIT       | Editar un tag cambiando solo la descripción                                                                | Editar Tags             | Descripción original y nueva generadas manualmente                    | N/A                |
+| EP_153_EDIT       | Editar un tag cambiando título y descripción                                                              | Editar Tags             | Título y descripción generados manualmente                            | N/A                |
+| EP_154_EDIT       | Editar un tag agregando caracteres especiales al título                                                   | Editar Tags             | Generación de datos manual con caracteres especiales                  | N/A                |
+| EP_155_EDIT       | Editar un tag agregando emojis al título                                                                  | Editar Tags             | Generación de datos manual con emojis                                 | N/A                |
+| EP_156_EDIT       | Editar un tag cambiando la descripción a una muy larga                                                    | Editar Tags             | Generación de datos con `faker` para crear descripciones extensas      | N/A                |
+| EP_157_EDIT       | Editar un tag cambiando la descripción a vacía                                                            | Editar Tags             | Descripción vacía generada manualmente                                | N/A                |
+| EP_158_EDIT       | Editar un tag dejando el título vacío (debe fallar)                                                       | Editar Tags             | Título vacío generado manualmente                                     | N/A                |
+| EP_159_DELETE     | Eliminar un tag desde el detalle                                                                          | Eliminar Tags           | Datos generados manualmente con título y descripción válidos          | N/A                |
+| EP_160_DELETE     | Verificar mensaje exacto antes de eliminar un tag                                                        | Eliminar Tags           | Datos generados manualmente para validar mensaje del modal            | N/A                |
+
+
+
 ## Entrega Semana 7 
 
 [Url entrega semana 7]()
