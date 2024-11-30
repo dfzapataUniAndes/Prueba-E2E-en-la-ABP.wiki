@@ -30,7 +30,7 @@
 
 ### Inventarios de pruebas manuales
 
-Las pruebas exploratorias se definieron en el siguiente archivo de [pruebas exploratorias](https://uniandes-my.sharepoint.com/:x:/r/personal/de_escobarc1_uniandes_edu_co/Documents/Inventario-pruebas-semana-8-grupo15.xlsx?d=w69ea00b44ba840f98df7591a15a628f1&csf=1&web=1&e=alAJwP)
+Las pruebas exploratorias se definieron en el siguiente archivo de [pruebas exploratorias](https://uniandes-my.sharepoint.com/:x:/g/personal/de_escobarc1_uniandes_edu_co/EbQA6mmoS_lAjfdZGhWmKPEBjk0kY-77y1F7CqU7kKsVvg?e=YGp0Li)
 
 ## Entrega Semana 7 
 
