@@ -15,7 +15,10 @@ Se encontraron 20 bugs con la etiqueta bug entrega final
 https://github.com/dfzapataUniAndes/Prueba-E2E-en-la-ABP/issues 
 
 ### Vídeo 
-Enlace vídeo entrega final
+Enlace vídeo entrega finalizada
+
+https://youtu.be/ZFeDNJeWd_w?si=tdmMDLedeFE9wwwL
+
 
 ### Escenarios automatizados de la estrategia de pruebas para la primera semana 
 Estas se ejecutan de acuerdo al readme del repo
