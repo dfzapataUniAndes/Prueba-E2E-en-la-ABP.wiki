@@ -3,7 +3,7 @@
 
 ## Entrega Semana 8
 
-# Escenarios de Edición y Eliminación de Tags
+# Escenarios de la estrategia de pruebas para la semana 1
 
 | **ID**           | **Descripción**                                                                                             | **Funcionalidad**      | **Estrategia de Generación de Datos**                                | **Bug Reportado** |
 |-------------------|-------------------------------------------------------------------------------------------------------------|-------------------------|------------------------------------------------------------------------|--------------------|
