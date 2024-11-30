@@ -3,7 +3,22 @@
 
 ## Entrega Semana 8
 
-### Escenarios de la estrategia de pruebas para la primera semana 
+### Estrategia de pruebas
+La estrategia de pruebas está en el siguiente [archivo](https://uniandes-my.sharepoint.com/:w:/g/personal/js_rodriguezm12345_uniandes_edu_co/EeBoIiUYd01GkWbEmn8NyUcB_e3GTbYLn_eqnD5j3uaCAg?e=M8oQ4L) 
+
+### Inventarios de pruebas manuales
+
+Las pruebas exploratorias se definieron en el siguiente archivo de [pruebas exploratorias](https://uniandes-my.sharepoint.com/:x:/g/personal/de_escobarc1_uniandes_edu_co/EbQA6mmoS_lAjfdZGhWmKPEBjk0kY-77y1F7CqU7kKsVvg?e=YGp0Li)
+
+### Registro de incidencias
+Se encontraron 20 bugs con la etiqueta bug entrega final
+https://github.com/dfzapataUniAndes/Prueba-E2E-en-la-ABP/issues 
+
+### Registro de incidencias
+Enlace vídeo entrega final
+
+### Escenarios automatizados de la estrategia de pruebas para la primera semana 
+Estas se ejecutan de acuerdo al readme del repo
 
 | **ID**           | **Descripción**                                                                                             | **Funcionalidad**      | **Estrategia de Generación de Datos**                                | **Bug Reportado** |
 |-------------------|-------------------------------------------------------------------------------------------------------------|-------------------------|------------------------------------------------------------------------|--------------------|
@@ -28,9 +43,7 @@
 | EP_159_DELETE     | Eliminar un tag desde el detalle                                                                          | Eliminar Tags           | Datos generados manualmente con título y descripción válidos          | N/A                |
 | EP_160_DELETE     | Verificar mensaje exacto antes de eliminar un tag                                                        | Eliminar Tags           | Datos generados manualmente para validar mensaje del modal            | N/A                |
 
-### Inventarios de pruebas manuales
 
-Las pruebas exploratorias se definieron en el siguiente archivo de [pruebas exploratorias](https://uniandes-my.sharepoint.com/:x:/g/personal/de_escobarc1_uniandes_edu_co/EbQA6mmoS_lAjfdZGhWmKPEBjk0kY-77y1F7CqU7kKsVvg?e=YGp0Li)
 
 ## Entrega Semana 7 
 
