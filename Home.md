@@ -28,7 +28,9 @@
 | EP_159_DELETE     | Eliminar un tag desde el detalle                                                                          | Eliminar Tags           | Datos generados manualmente con título y descripción válidos          | N/A                |
 | EP_160_DELETE     | Verificar mensaje exacto antes de eliminar un tag                                                        | Eliminar Tags           | Datos generados manualmente para validar mensaje del modal            | N/A                |
 
+### Inventarios de pruebas manuales
 
+Las pruebas exploratorias se definieron en el siguiente archivo de [pruebas exploratorias](https://uniandes-my.sharepoint.com/:x:/r/personal/de_escobarc1_uniandes_edu_co/Documents/Inventario-pruebas-semana-8-grupo15.xlsx?d=w69ea00b44ba840f98df7591a15a628f1&csf=1&web=1&e=alAJwP)
 
 ## Entrega Semana 7 
 
