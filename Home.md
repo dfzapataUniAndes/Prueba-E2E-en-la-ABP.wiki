@@ -14,7 +14,7 @@ Las pruebas exploratorias se definieron en el siguiente archivo de [pruebas expl
 Se encontraron 20 bugs con la etiqueta bug entrega final
 https://github.com/dfzapataUniAndes/Prueba-E2E-en-la-ABP/issues 
 
-### Registro de incidencias
+### Vídeo 
 Enlace vídeo entrega final
 
 ### Escenarios automatizados de la estrategia de pruebas para la primera semana 
