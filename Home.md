@@ -3,7 +3,7 @@
 
 ## Entrega Semana 8
 
-# Escenarios de la estrategia de pruebas para la semana 1
+### Escenarios de la estrategia de pruebas para la primera semana 
 
 | **ID**           | **Descripción**                                                                                             | **Funcionalidad**      | **Estrategia de Generación de Datos**                                | **Bug Reportado** |
 |-------------------|-------------------------------------------------------------------------------------------------------------|-------------------------|------------------------------------------------------------------------|--------------------|
