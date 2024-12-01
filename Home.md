@@ -51,7 +51,11 @@ Estas se ejecutan de acuerdo al readme del repo
 | EP_163    | Como administrador visualizo y restauro ediciones previas de un post                                                     | Programar Post           | Datos generados manualmente para validar            | N/A                |
 | EP_164    | Como administrador inicio sesión, creo un post en Ghost con titulo y contenido generados aleatoriamente excesivamente largo. Luego lo veo en el listado de posts                                                     | Crear Post           | Datos generados de forma aleatoria          | N/A                |
 | EP_165    | Como administrador inicio sesión, creo un post en Ghost con titulo y contenido generados aleatoriamente excesivamente largo. Luego lo veo en el listado de posts   | Crear Post           | Datos generados de forma aleatoria          | N/A                |
-
+| EP_166    | Como administrador inicio sesión, creo un post en Ghost con titulo y contenido generados pseudo aleatoriamente con caracteres especiales. Luego lo veo en el listado de posts   | Crear Post           | Datos generados de forma pseudo aleatoria          | N/A                |
+| EP_167    | Como administrador inicio sesión, creo un post en Ghost con titulo y contenido generados aleatoriamente con caracteres especiales. Luego lo veo en el listado de posts.   | Crear Post           | Datos generados de forma aleatoria          | N/A                |
+| EP_168    | Como administrador inicio sesión, trato de crear un post en Ghost sin titulo pero contenido alfanumérico creado a priori desde archivo json y hago clic en publicar. Luego veo el post en el listado de posts.   | Crear Post           | Datos generados desde pool de datos         | N/A                |
+| EP_169    | Como administrador inicio sesión, trato de crear un post en Ghost sin titulo y contenido alfanumérico creado pesudo aleatorio y hago clic en publicar. Luego veo el post en el listado de posts.   | Crear Post           |  Datos generados de forma pesudo aleatoria    | N/A                |
+| EP_170    | Como administrador inicio sesión, trato de crear un post en Ghost sin titulo y contenido alfanumérico creado pesudo aleatorio y hago clic en publicar. Luego veo el post en el listado de posts.      | Crear Post           | Datos generados de forma pesudo aleatoria | N/A                |
 
 
 ## Entrega Semana 7 
