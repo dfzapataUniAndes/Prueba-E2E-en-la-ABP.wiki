@@ -45,6 +45,12 @@ Estas se ejecutan de acuerdo al readme del repo
 | EP_158_EDIT       | Editar un tag dejando el título vacío (debe fallar)                                                       | Editar Tags             | Título vacío generado manualmente                                     | N/A                |
 | EP_159_DELETE     | Eliminar un tag desde el detalle                                                                          | Eliminar Tags           | Datos generados manualmente con título y descripción válidos          | N/A                |
 | EP_160_DELETE     | Verificar mensaje exacto antes de eliminar un tag                                                        | Eliminar Tags           | Datos generados manualmente para validar mensaje del modal            | N/A                |
+| EP_160_DELETE     | Verificar mensaje exacto antes de eliminar un tag                                                        | Eliminar Tags           | Datos generados manualmente para validar mensaje del modal            | N/A                |
+| EP_161    | Debe permitir seleccionar la fecha correcta al programar un post                                                      | Programar Post           | Datos generados manualmente para validar            | N/A                |
+| EP_162    | Como administrador edito una imagen recortándola, aplico efectos y guardo los cambios correctamente                                                     | Programar Post           | Datos generados manualmente para validar            | N/A                |
+| EP_163    | Como administrador visualizo y restauro ediciones previas de un post                                                     | Programar Post           | Datos generados manualmente para validar            | N/A                |
+| EP_164    | Como administrador inicio sesión, creo un post en Ghost con titulo y contenido generados aleatoriamente excesivamente largo. Luego lo veo en el listado de posts                                                     | Crear Post           | Datos generados de forma aleatoria          | N/A                |
+| EP_165    | Como administrador inicio sesión, creo un post en Ghost con titulo y contenido generados aleatoriamente excesivamente largo. Luego lo veo en el listado de posts   | Crear Post           | Datos generados de forma aleatoria          | N/A                |
 
 
 
